@@ -54,3 +54,10 @@ Add AWS S3 Bucket Keys to application.properties
         }
     ]
 }`
+
+### About
+* This Spring Boot app accepts an entity_identifier and a user_id as headers and a max of 5 files in its body.
+* The files can only be images or video.
+* Max size of total files is 100 MB, max size per image is 10 MB and max size per video is 50 MB.
+* All properties are listed in application.properties.
+
