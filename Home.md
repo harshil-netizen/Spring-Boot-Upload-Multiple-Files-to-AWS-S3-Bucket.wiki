@@ -4,17 +4,17 @@ Welcome to the Spring-Boot-Upload-Multiple-Files-to-AWS-S3-Bucket wiki!
 Add AWS S3 Bucket Keys to application.properties
 
 ### Sample Curl
-curl --location --request POST 'http://localhost:8080/file-upload' \
+`curl --location --request POST 'http://localhost:8080/file-upload' \
 --header 'entity-identifier: testEntity' \
 --header 'user-id: testUser' \
 --form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Dog.jpg"' \
 --form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Monkey.jpg"' \
 --form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Battery_3GP.3gp"' \
 --form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Mouse.jpg"' \
---form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Cow.jpg"'
+--form 'files=@"/home/harshilchoudhary/Project_Files/Test files for AWS Upload/Cow.jpg"'`
 
 ### Sample Response
-{
+`{
     "requestId": "e058bd31-e056-4068-be31-adda73335816",
     "mediaDTOList": [
         {
@@ -53,4 +53,4 @@ curl --location --request POST 'http://localhost:8080/file-upload' \
             "type": "image"
         }
     ]
-}
+}`
